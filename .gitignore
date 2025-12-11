@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# But don't ignore these specific files
+!data_preprocessing.py
+!TestSimulation.py
+!utils.py
+!package_list.txt
+!driving_log.csv
+!.gitignore
+

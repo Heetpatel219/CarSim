@@ -1,0 +1,11 @@
+numpy
+pandas
+opencv-python
+Pillow
+matplotlib
+tensorflow==2.11.0
+scikit-learn
+flask
+python-socketio
+eventlet
+h5py
